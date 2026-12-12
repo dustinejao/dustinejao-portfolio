@@ -2108,10 +2108,27 @@ a.st-row:active .st-get { transform: scale(.94); }
 .st-links a { font-size: .8rem; color: var(--muted); text-decoration: none; }
 .st-links a:hover { color: var(--text); text-decoration: underline; text-underline-offset: 3px; }
 
-/* ---------- Home: CastCut and CalOff, side by side ------------- */
+/* ---------- Home: CastCut and QuoteCut side by side, CalOff below --- */
 .hero-split { display: grid; gap: 12px; margin-bottom: 12px; }
 .hero-split .hero.product-hero { margin-bottom: 0; }
-.hero-split .product-caloff { order: -1; }
+/* QuoteCut keeps its own look in both themes: warm paper, ink and one chartreuse marker. */
+.product-quotecut { background: #FBFAF7; color: #191817; }
+.product-quotecut .product-sub { color: #6F6A64; }
+.product-quotecut .product-title span { background: linear-gradient(transparent 12%, #E2F56B 12%, #E2F56B 90%, transparent 90%); padding: 0 .06em; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.quotecut-stage { display: grid; gap: 10px; max-width: 540px; margin: 2.5rem auto 0; padding: 0 24px 2.5rem; text-align: left; }
+.qc-card { background: #fff; border: 1px solid #ECE9E4; border-radius: 16px; padding: 16px 18px; box-shadow: 0 18px 50px rgba(25, 24, 23, .10), 0 3px 10px rgba(25, 24, 23, .05); }
+.qc-theme { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .15rem 1rem; margin: 0 0 .8rem; font-size: .8rem; color: #6F6A64; }
+.qc-theme b { color: #191817; font-weight: 600; }
+.qc-theme span { white-space: nowrap; }
+.qc-quote { margin: 0; font-family: Georgia, "Times New Roman", serif; font-size: clamp(1.1rem, 1.9vw, 1.45rem); line-height: 1.35; letter-spacing: 0; color: #191817; }
+.qc-quote mark { background: #E2F56B; color: inherit; padding: 0 .08em; }
+.qc-by { display: flex; align-items: center; gap: .5rem; margin: .9rem 0 0; font-size: .8rem; font-weight: 600; }
+.qc-by span { color: #6F6A64; font-weight: 400; }
+.qc-by em { margin-left: auto; padding: 3px 12px; border-radius: 999px; background: #E2F56B; font-style: normal; font-size: .75rem; }
+.qc-by i, .qc-more i { display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; width: 22px; height: 22px; border-radius: 50%; background: #FFD9C7; color: #8A3B12; font-style: normal; font-size: .65rem; font-weight: 700; }
+.qc-more { display: flex; align-items: center; gap: .6rem; margin-inline: 14px; padding: 11px 16px; font-size: .85rem; color: #3A3835; box-shadow: 0 8px 24px rgba(25, 24, 23, .07); }
+.qc-more i.qc-b { background: #E6DEFF; color: #4B2FA3; }
+.qc-more i.qc-c { background: #CFF0DC; color: #1F6B3F; }
 .product-caloff { background: var(--tile); color: var(--tile-ink); }
 .product-caloff .product-title span { color: var(--tile-2); }
 .product-caloff .product-sub { color: var(--tile-2); }
@@ -2123,7 +2140,8 @@ a.st-row:active .st-get { transform: scale(.94); }
 [data-theme="dark"] .caloff-dark { display: block !important; }
 @media (min-width: 900px) {
   .hero-split { grid-template-columns: 1fr 1fr; }
-  .hero-split .product-caloff { order: 0; }
+  .hero-split .quotecut-stage { margin-top: 2.25rem; padding: 0 20px 2rem; }
+  .hero-split .qc-quote { font-size: clamp(1.05rem, 1.5vw, 1.3rem); }
   .hero-split .product-hero-link { height: 100%; padding-bottom: 0; }
   .hero-split .product-title { font-size: clamp(2.5rem, 4vw, 3.75rem); }
   .hero-split .product-sub { font-size: 1.1rem; max-width: 22em; }
@@ -2132,5 +2150,4 @@ a.st-row:active .st-get { transform: scale(.94); }
   .hero-split .castcut-ruler { padding-left: 80px; }
   .hero-split .castcut-tracks { height: clamp(140px, 13vw, 190px); margin-right: 14px; }
   .hero-split .castcut-ready { display: none; }
-  .hero-split .caloff-stage { height: clamp(300px, 27vw, 400px); }
 }

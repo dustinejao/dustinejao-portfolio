@@ -14,7 +14,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 
 <!-- SEO -->
-<meta name="description" content="Dustine Jao is a video editor, multimedia artist and app developer in Manila. Maker of CastCut, the automatic podcast editor for Mac and Windows, and the CalOff, Liriko, Barya and Singil apps.">
+<meta name="description" content="Dustine Jao is a video editor, multimedia artist and app developer in Manila. Maker of CastCut, the automatic podcast editor for Mac and Windows, QuoteCut, user interview analysis for Mac, and the CalOff, Liriko, Barya and Singil apps.">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="author" content="Dustine Jao">
 <meta name="keywords" content="Dustine Jao, DJ, CastCut founder, video editor, video production, multimedia artist, audio post production, short-form video, podcast editing, app developer, Manila, remote video editor">
@@ -30,7 +30,7 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.dustinejao.com/">
 <meta property="og:title" content="Dustine Jao | Video Editor, Multimedia Artist &amp; Maker of CastCut">
-<meta property="og:description" content="Video, audio post, design and apps by Dustine Jao. Creator of CastCut, CalOff, Liriko, Barya and Singil. Manila, worldwide.">
+<meta property="og:description" content="Video, audio post, design and apps by Dustine Jao. Creator of CastCut, QuoteCut, CalOff, Liriko, Barya and Singil. Manila, worldwide.">
 <meta property="og:site_name" content="Dustine Jao">
 <meta property="og:image" content="https://www.dustinejao.com/images/og-image.png">
 <meta property="og:image:width" content="1201">
@@ -61,7 +61,7 @@
       "alternateName": "DJ",
       "url": "https://www.dustinejao.com/",
       "image": "https://www.dustinejao.com/images/dj.webp",
-      "description": "Video editor, multimedia artist and app developer in Manila, Philippines. Founder and developer of CastCut, the automatic multicam podcast editor for Mac and Windows, and maker of the CalOff, Liriko, Barya and Singil apps.",
+      "description": "Video editor, multimedia artist and app developer in Manila, Philippines. Founder and developer of CastCut, the automatic multicam podcast editor for Mac and Windows, and QuoteCut, local user interview analysis for Mac, and maker of the CalOff, Liriko, Barya and Singil apps.",
       "jobTitle": "Founder of CastCut; Video Editor and Multimedia Artist",
       "worksFor": {
         "@id": "https://www.getcastcut.com/#org"
@@ -164,18 +164,24 @@
         {
           "@type": "ListItem",
           "position": 2,
+          "name": "QuoteCut: user interview analysis and highlight reels for Mac",
+          "url": "https://www.getquotecut.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
           "name": "Barya: offline expense tracker for iPhone",
           "url": "https://www.dustinejao.com/barya/"
         },
         {
           "@type": "ListItem",
-          "position": 3,
+          "position": 4,
           "name": "Liriko: offline lyrics and rhyme writer for iPhone, iPad and Android",
           "url": "https://www.dustinejao.com/liriko/"
         },
         {
           "@type": "ListItem",
-          "position": 4,
+          "position": 5,
           "name": "Singil: offline invoice maker for iPhone",
           "url": "https://www.dustinejao.com/singil/"
         }
@@ -217,7 +223,7 @@
 </header>
 
 <main class="home">
-  <!-- Product heroes: CastCut and CalOff side by side, then Barya, then the portfolio. -->
+  <!-- Product heroes: CastCut and QuoteCut side by side, then CalOff, then Barya, then the portfolio. -->
   <div class="hero-split">
   <section class="hero product-hero product-castcut" id="top" aria-labelledby="castcut-title" data-loop>
     <a class="product-hero-link" href="/castcut/">
@@ -248,6 +254,27 @@
       </div>
     </a>
   </section>
+  <section class="hero product-hero product-quotecut" id="quotecut" aria-labelledby="quotecut-title">
+    <a class="product-hero-link" href="https://www.getquotecut.com/" target="_blank" rel="noopener">
+      <div class="product-copy container">
+        <p class="product-name"><img src="/images/apps/quotecut.webp" alt="" width="40" height="40" decoding="async">QuoteCut</p>
+        <h2 class="product-title" id="quotecut-title">Every interview,<br><span>cut to the quotes.</span></h2>
+        <p class="product-sub">User interview analysis for Mac. Transcripts, themes and highlight reels, with nothing uploaded.</p>
+        <span class="ap-btn product-cta">Explore QuoteCut</span>
+      </div>
+      <div class="quotecut-stage" aria-hidden="true">
+        <div class="qc-card">
+          <p class="qc-theme"><b>Shipping shows up too late</b><span>4 people said this</span></p>
+          <p class="qc-quote">&ldquo;I got all the way to the end and then <mark>shipping was twelve dollars</mark>. I just closed the tab.&rdquo;</p>
+          <p class="qc-by"><i>M</i>Maria<span>Interview 2 &middot; 3:41</span><em>Cut</em></p>
+        </div>
+        <div class="qc-card qc-more"><i class="qc-b">J</i>&ldquo;The free shipping banner felt like a trick.&rdquo;</div>
+        <div class="qc-card qc-more"><i class="qc-c">S</i>&ldquo;I wanted the total before typing my address.&rdquo;</div>
+      </div>
+    </a>
+  </section>
+  </div>
+
   <section class="hero product-hero product-caloff" id="caloff" aria-labelledby="caloff-title">
     <a class="product-hero-link" href="/caloff/">
       <div class="product-copy container">
@@ -264,7 +291,6 @@
       </div>
     </a>
   </section>
-  </div>
 
   <section class="hero product-hero product-barya" id="barya" aria-labelledby="barya-title">
     <a class="product-hero-link" href="https://apps.apple.com/us/app/barya-offline-expense-tracker/id6811890999" target="_blank" rel="noopener">
