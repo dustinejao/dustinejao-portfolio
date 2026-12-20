@@ -410,3 +410,11 @@ footer { margin-top: 96px; border-top: 1px solid var(--rule); padding: 44px 0 48
 .video-btn svg { width: 32px; height: 32px; fill: #000; margin-left: 4px; }
 .video-play:hover .video-btn { transform: translate(-50%, -50%) scale(1.06); }
 .video-len { position: absolute; right: 14px; bottom: 12px; padding: 3px 8px; border-radius: 6px; background: rgba(0,0,0,.72); color: #fff; font-size: 13px; font-weight: 600; font-variant-numeric: tabular-nums; }
+
+/* --- Portion calculator on the dish pages -------------------------------- */
+.portion { display: grid; grid-template-columns: 1fr 1fr; gap: 0 14px; margin: 16px 0 0; padding: 22px 24px; background: var(--card); border-radius: 18px; box-shadow: var(--shadow); }
+.portion .field { min-width: 0; }
+.portion .field input, .portion .field select { width: 100%; }
+.portion-out { grid-column: 1 / -1; display: block; padding-top: 14px; border-top: 1px solid var(--rule); }
+.portion-out b { display: block; font-size: 30px; line-height: 1.15; letter-spacing: -.6px; font-variant-numeric: tabular-nums; }
+.portion-out span { display: block; margin-top: 4px; font-size: 15px; color: var(--ink-2); }

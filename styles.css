@@ -1910,15 +1910,6 @@ a.st-row:focus-visible { outline: 2px solid var(--pink); outline-offset: 4px; }
   box-shadow: 0 0 0 .5px rgba(0, 0, 0, .14), 0 2px 8px rgba(0, 0, 0, .06);
   transition: transform .3s cubic-bezier(.3, 1.6, .5, 1);
 }
-.st-icon-housecut { position: relative; overflow: hidden; }
-.st-icon-housecut img {
-  position: absolute;
-  width: 123%;
-  height: 123%;
-  max-width: none;
-  top: -11.5%;
-  left: -11.5%;
-}
 [data-theme="dark"] .st-icon { box-shadow: 0 0 0 .5px rgba(255, 255, 255, .16); }
 @media (hover: hover) {
   a.st-row:hover .st-icon { transform: translateY(-2px) rotate(-4deg); }
@@ -2108,34 +2099,22 @@ a.st-row:active .st-get { transform: scale(.94); }
 .st-links a { font-size: .8rem; color: var(--muted); text-decoration: none; }
 .st-links a:hover { color: var(--text); text-decoration: underline; text-underline-offset: 3px; }
 
-/* ---------- Home: CastCut and QuoteCut side by side, CalOff below --- */
+/* ---------- Home: CastCut and HouseCut side by side, CalOff below --- */
 .hero-split { display: grid; gap: 12px; margin-bottom: 12px; }
 .hero-split .hero.product-hero { margin-bottom: 0; }
-/* QuoteCut keeps its own look in both themes: warm paper, ink and one chartreuse marker. */
-/* QuoteCut's own type: Newsreader for quotes, Onest for the wordmark (SIL Open Font License,
-   licenses in /fonts/quotecut). Only this section loads them. */
-@font-face { font-family: "QC Newsreader"; src: url("/fonts/quotecut/newsreader.woff2") format("woff2"); font-weight: 200 800; font-display: swap; }
-@font-face { font-family: "QC Onest"; src: url("/fonts/quotecut/onest.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
-.product-quotecut { background: #FBFAF7; color: #191817; }
-.product-quotecut .product-name { font-family: "QC Onest", var(--font-sans); letter-spacing: -.01em; }
-.product-quotecut .product-cta { background: #191817; color: #fff; }
-.product-quotecut.product-hero-link:hover .product-cta, .product-quotecut .product-hero-link:hover .product-cta { background: #33312E; }
-.product-quotecut .product-sub { color: #6F6A64; }
-.product-quotecut .product-title span { background: linear-gradient(transparent 12%, #E2F56B 12%, #E2F56B 90%, transparent 90%); padding: 0 .06em; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
-.quotecut-stage { display: grid; gap: 10px; max-width: 540px; margin: 2.5rem auto 0; padding: 0 24px 2.5rem; text-align: left; }
-.qc-card { background: #fff; border: 1px solid #ECE9E4; border-radius: 16px; padding: 16px 18px; box-shadow: 0 18px 50px rgba(25, 24, 23, .10), 0 3px 10px rgba(25, 24, 23, .05); }
-.qc-theme { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .15rem 1rem; margin: 0 0 .8rem; font-size: .8rem; color: #6F6A64; }
-.qc-theme b { color: #191817; font-weight: 600; }
-.qc-theme span { white-space: nowrap; }
-.qc-quote { margin: 0; font-family: "QC Newsreader", Georgia, "Times New Roman", serif; font-size: clamp(1.1rem, 1.9vw, 1.45rem); line-height: 1.35; letter-spacing: 0; color: #191817; }
-.qc-quote mark { background: #E2F56B; color: inherit; padding: 0 .08em; }
-.qc-by { display: flex; align-items: center; gap: .5rem; margin: .9rem 0 0; font-size: .8rem; font-weight: 600; }
-.qc-by span { color: #6F6A64; font-weight: 400; }
-.qc-by em { margin-left: auto; padding: 3px 12px; border-radius: 999px; background: #E2F56B; font-style: normal; font-size: .75rem; }
-.qc-by i, .qc-more i { display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; width: 22px; height: 22px; border-radius: 50%; background: #FFD9C7; color: #8A3B12; font-style: normal; font-size: .65rem; font-weight: 700; }
-.qc-more { display: flex; align-items: center; gap: .6rem; margin-inline: 14px; padding: 11px 16px; font-size: .85rem; color: #3A3835; box-shadow: 0 8px 24px rgba(25, 24, 23, .07); }
-.qc-more i.qc-b { background: #E6DEFF; color: #4B2FA3; }
-.qc-more i.qc-c { background: #CFF0DC; color: #1F6B3F; }
+.product-housecut { background: #f6f4ef; color: #1c1b18; }
+.product-housecut .product-cta { background: #1c1b18; color: white; }
+.product-housecut .product-hero-link:hover .product-cta { background: #48433c; }
+.product-housecut .product-sub { color: #57544e; }
+.product-housecut .product-title span { color: #946038; }
+.housecut-stage { display: flex; justify-content: center; align-items: center; isolation: isolate; width: min(79%, 440px); margin: 2.2rem auto 0; padding-bottom: 2rem; }
+.housecut-stage img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.housecut-stage > img { width: 33%; height: auto; border-radius: 15px; box-shadow: 0 12px 32px #45291029; }
+.housecut-stage > img:first-child { transform: translateX(7%) rotate(-6deg); }
+.housecut-stage > img:last-child { transform: translateX(-7%) rotate(6deg); }
+.housecut-frame { position: relative; flex: 0 0 35%; aspect-ratio: 9 / 16; overflow: hidden; border: 4px solid #211f1b; border-radius: 20px; z-index: 1; box-shadow: 0 14px 32px #36210f45; }
+.housecut-frame span { position: absolute; inset: auto 0 0; padding: 44% 0 20%; color: #fff; background: linear-gradient(transparent,#1b130ea8); font-size: clamp(.7rem,1.15vw,1rem); letter-spacing: .03em; text-transform: uppercase; font-weight: 700; }
+.housecut-frame small { display: block; font-size: .55em; letter-spacing: .15em; margin-top: .3em; }
 .product-caloff { background: var(--tile); color: var(--tile-ink); }
 .product-caloff .product-title span { color: var(--tile-2); }
 .product-caloff .product-sub { color: var(--tile-2); }
@@ -2147,8 +2126,6 @@ a.st-row:active .st-get { transform: scale(.94); }
 [data-theme="dark"] .caloff-dark { display: block !important; }
 @media (min-width: 900px) {
   .hero-split { grid-template-columns: 1fr 1fr; }
-  .hero-split .quotecut-stage { margin-top: 2.25rem; padding: 0 20px 2rem; }
-  .hero-split .qc-quote { font-size: clamp(1.05rem, 1.5vw, 1.3rem); }
   .hero-split .product-hero-link { height: 100%; padding-bottom: 0; }
   .hero-split .product-title { font-size: clamp(2.5rem, 4vw, 3.75rem); }
   .hero-split .product-sub { font-size: 1.1rem; max-width: 22em; }

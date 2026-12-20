@@ -19,6 +19,9 @@
 .g-prose ul, .g-prose ol { margin: 0 0 1rem; padding-left: 1.2rem; }
 .g-prose li { margin-bottom: .4rem; }
 .g-prose a { color: var(--ink); text-underline-offset: 3px; }
+/* Buttons inside prose keep their own colours; the link colour hid their label. */
+.g-prose a.get { color: var(--bg); text-decoration: none; }
+.g-prose a.get:hover { color: var(--ink); }
 .g-prose strong { color: var(--ink); }
 .answer { margin: 1.5rem 0; padding: 1.1rem 0; border-top: var(--rule) solid var(--ink); border-bottom: var(--rule) solid var(--hairline); }
 .answer p { margin: 0; font-size: 1.1875rem; color: var(--ink); line-height: 1.5; }

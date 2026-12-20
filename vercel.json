@@ -3,17 +3,17 @@
   "redirects": [
     {
       "source": "/listingflow",
-      "destination": "https://housecut.dustinejao.com/",
+      "destination": "https://www.gethousecut.com/",
       "permanent": true
     },
     {
       "source": "/listingcut",
-      "destination": "https://housecut.dustinejao.com/",
+      "destination": "https://www.gethousecut.com/",
       "permanent": true
     },
     {
       "source": "/housecut",
-      "destination": "https://housecut.dustinejao.com/",
+      "destination": "https://www.gethousecut.com/",
       "permanent": true
     },
     {
