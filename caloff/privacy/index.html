@@ -117,11 +117,12 @@
   </div>
 
 <div class="prose">
-<p class="stamp">Effective 6 November 2026</p>
+<p class="stamp">Effective 22 December 2026</p>
 
 <p><strong>Your meal photos, nutrition log and health profile stay on your
-devices.</strong> CalOff has no account system or server for those records.
-Model downloads and purchase verification use the network as described below.</p>
+devices and, if you turn on iCloud sync, in your own private iCloud storage.</strong>
+CalOff has no account system or server for those records. Model downloads
+and purchase verification use the network as described below.</p>
 
 <h2>What stays on your device</h2>
 <p>The app stores or processes the following locally:</p>
@@ -139,10 +140,45 @@ Model downloads and purchase verification use the network as described below.</p
   <li><strong>Foods you save</strong> to the local food database.</li>
   <li><strong>Scan history and corrections</strong>, including model
   responses, corrected names and image embeddings used to remember meals.</li>
+  <li><strong>Reference photos.</strong> When you add a photo to a food you
+  enter by hand, the app keeps only an image embedding (a list of numbers
+  describing how the food looks) so later scans recognise it. The photo
+  itself is not kept.</li>
 </ul>
 <p>These records are not uploaded to CalOff or a remote food-recognition
 service. Your platform's backup and paired-device sync settings can also
 apply, as described below.</p>
+
+<h2>iCloud sync (iPhone and iPad)</h2>
+<p>iCloud sync is off until you turn it on. When it is on, CalOff keeps your
+food log, weight history, profile and goals, saved foods, corrected food names
+and meal thumbnails in step across your Apple devices using your own private
+iCloud database (Apple CloudKit). You can turn it off at any time in
+Settings.</p>
+<p>These records are stored in your iCloud account under Apple's
+<a href="https://www.apple.com/legal/privacy/" rel="noopener">privacy
+policy</a>. CalOff, its developer and other iCloud users cannot read them.
+Scan history and remembered-meal embeddings are not synced. Turning sync off
+stops future syncing; it does not delete what is already in iCloud.</p>
+
+<h2>Apple Health (iPhone)</h2>
+<p>Apple Health is off until you turn it on in Settings, which shows Apple's
+own permission screen. You choose what CalOff may read and write.</p>
+<ul>
+  <li><strong>Written to Health:</strong> the calories, protein, carbohydrate
+  and fat of each food you log on that iPhone, with its name and time, and
+  your weigh-ins. Editing or deleting a log in CalOff updates or removes it
+  in Health.</li>
+  <li><strong>Read from Health:</strong> your body weight only, so a newer
+  weight from a smart scale or another app can update your targets.</li>
+</ul>
+<p>Health data is handled on your device and through Apple's own Health
+sync. CalOff never sends it to a server, never uses it for advertising or
+marketing, and never shares it with anyone. You can change or revoke access
+at any time in the Health app or in iOS Settings → Health → Data Access
+&amp; Devices. Turning Apple Health off in CalOff stops future writes;
+data already saved to Health stays there until you delete it in the Health
+app.</p>
 
 <h2>Model downloads</h2>
 <p>Before the first scan, CalOff downloads the recognition model files,
@@ -187,7 +223,10 @@ a connection.</p>
   <li><strong>Camera</strong>, to photograph a meal. The live preview runs
   inside the app; frames are used for the scan and nothing else.</li>
   <li><strong>Photo library</strong>, only when you choose to log a meal
-  you already photographed, and only for the image you pick.</li>
+  you already photographed, or add a reference photo to a food, and only
+  for the image you pick.</li>
+  <li><strong>Apple Health</strong> (iPhone), only if you turn it on, as
+  described above.</li>
   <li><strong>Internet</strong> (Android), for model downloads, purchase
   verification and links you choose to open.</li>
 </ul>
@@ -210,11 +249,18 @@ information requires removal.</p>
 <h2>Deleting your data</h2>
 <p>You control the local meal and health records:</p>
 <ul>
-  <li><strong>Settings → Reset</strong> inside the app clears the food log,
-  profile, weight history, saved foods, scan records and meal thumbnails.</li>
+  <li><strong>Settings → Reset CalOff</strong> inside the app clears the food
+  log, profile, weight history, saved foods, scan records and meal
+  thumbnails. With iCloud sync on, it also deletes the synced copies from
+  your iCloud. Data CalOff saved to Apple Health is kept; delete it in the
+  Health app.</li>
+  <li><strong>Settings → Export food log</strong> saves your full food log
+  as a CSV file you can keep or move to another service.</li>
   <li><strong>Delete the app.</strong> iOS and Android remove the app's
   private storage. Device backups and original photos in your photo library
-  are managed separately through your platform settings.</li>
+  are managed separately through your platform settings. Deleting the app
+  does not delete its iCloud copy: reset CalOff first, or remove it in iOS
+  Settings → your name → iCloud → Manage Storage.</li>
 </ul>
 <p>Resetting or deleting CalOff does not cancel a subscription or erase store
 transaction records. Manage subscriptions through Apple or Google. Contact
@@ -224,7 +270,7 @@ may need to be retained by the store or provider.</p>
 <h2>Your rights</h2>
 <p>Laws such as the GDPR, the UK GDPR, the CCPA/CPRA and the Philippine Data
 Privacy Act give you rights of access, correction, deletion, portability and
-objection over personal data. You can view, edit and delete local meal and
+objection over personal data. You can view, edit, export and delete your meal and
 health records in the app. Contact us for requests concerning purchase or
 support information; we may need transaction details to locate an anonymous
 purchase record.</p>
