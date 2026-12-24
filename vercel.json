@@ -2,6 +2,26 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "redirects": [
     {
+      "source": "/liriko/rhymes/magkasama",
+      "destination": "/liriko/rhymes/kasama/",
+      "permanent": true
+    },
+    {
+      "source": "/liriko/rhymes/magkasama/",
+      "destination": "/liriko/rhymes/kasama/",
+      "permanent": true
+    },
+    {
+      "source": "/liriko/rhymes/magpakailanman",
+      "destination": "/liriko/rhymes/kailanman/",
+      "permanent": true
+    },
+    {
+      "source": "/liriko/rhymes/magpakailanman/",
+      "destination": "/liriko/rhymes/kailanman/",
+      "permanent": true
+    },
+    {
       "source": "/listingflow",
       "destination": "https://www.gethousecut.com/",
       "permanent": true
