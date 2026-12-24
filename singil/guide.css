@@ -58,10 +58,10 @@
 @media (min-width: 900px) and (hover: hover) { .qr { display: flex; } }
 
 /* --- Invoice generator ------------------------------------------------- */
-.gen { display: grid; gap: 20px; margin-top: 24px; align-items: start; }
-@media (min-width: 980px) { .gen { grid-template-columns: 400px 1fr; } }
+.gen { display: grid; grid-template-columns: minmax(0, 1fr); gap: 20px; margin-top: 24px; align-items: start; }
+@media (min-width: 980px) { .gen { grid-template-columns: 400px minmax(0, 1fr); } }
 .gen form { background: var(--card); border-radius: var(--radius); padding: 20px; }
-.gen fieldset { border: 0; margin: 0 0 18px; }
+.gen fieldset { min-width: 0; border: 0; margin: 0 0 18px; }
 .gen legend { font-size: 13px; font-weight: 600; color: var(--secondary); letter-spacing: .02em; margin-bottom: 8px; text-transform: uppercase; }
 .gen label { display: block; font-size: 13px; color: var(--secondary); margin: 8px 0 4px; }
 .gen input, .gen select, .gen textarea {
@@ -70,8 +70,8 @@
 }
 .gen input:focus, .gen select:focus, .gen textarea:focus { outline: none; border-color: var(--accent); }
 .gen textarea { min-height: 72px; resize: vertical; }
-.gen .two { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-.item { display: grid; grid-template-columns: 1fr 64px 96px 28px; gap: 6px; align-items: center; margin-bottom: 6px; }
+.gen .two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.item { display: grid; grid-template-columns: minmax(0, 1fr) 64px 96px 28px; gap: 6px; align-items: center; margin-bottom: 6px; }
 .item input { padding: 9px 10px; font-size: 15px; }
 .item button { background: none; border: 0; color: var(--secondary); font-size: 20px; cursor: pointer; line-height: 1; }
 .add { background: var(--fill); color: var(--text); border: 0; border-radius: 10px; padding: 9px 12px; font: inherit; font-size: 15px; cursor: pointer; margin-top: 4px; }
