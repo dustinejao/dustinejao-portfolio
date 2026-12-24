@@ -39,9 +39,9 @@
 
 /* Calculator. */
 .calc { display: grid; gap: 0; margin: 1.5rem 0 0; border-top: var(--rule) solid var(--ink); }
-@media (min-width: 860px) { .calc { grid-template-columns: 1fr 1fr; } .calc .out { border-left: var(--rule) solid var(--hairline); padding-left: 2rem; } }
-.calc form { padding: 1.25rem 0; }
-.calc .out { padding: 1.25rem 0; }
+@media (min-width: 860px) { .calc { grid-template-columns: 1fr 1fr; } .calc form { padding-right: 2rem; } .calc .out { border-left: var(--rule) solid var(--hairline); padding-left: 2rem; } }
+.calc form { padding-top: 1.25rem; padding-bottom: 1.25rem; }
+.calc .out { padding-top: 1.25rem; padding-bottom: 1.25rem; }
 .f { display: grid; gap: .35rem; margin-bottom: 1.1rem; }
 .f label { font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
 .f .peso { display: flex; align-items: baseline; gap: .3rem; border-bottom: var(--rule) solid var(--ink); }

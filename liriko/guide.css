@@ -20,6 +20,7 @@
 .g-prose li { margin-bottom: .45rem; }
 .g-prose strong { color: var(--text-primary); }
 .g-prose a { color: var(--accent-light); text-decoration: underline; text-underline-offset: 3px; }
+.g-prose a.btn-primary { color: #fff; text-decoration: none; }
 .g-prose em.ex { font-family: var(--font-serif); color: var(--text-primary); }
 .g-prose blockquote { margin: 1.25rem 0; padding: 1rem 1.25rem; border-left: 2px solid var(--accent); background: var(--surface); border-radius: 0 12px 12px 0; font-family: var(--font-serif); font-size: 1.125rem; color: var(--text-primary); }
 .g-prose blockquote p { color: inherit; margin: 0; }
