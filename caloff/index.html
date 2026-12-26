@@ -41,7 +41,7 @@
       "applicationCategory": "HealthApplication",
       "applicationSubCategory": "Calorie counter",
       "operatingSystem": "iOS 16.4 or later",
-      "softwareVersion": "1.0.3",
+      "softwareVersion": "1.0.4",
       "datePublished": "2026-11-26",
       "fileSize": "244 MB",
       "contentRating": "9+",
@@ -62,6 +62,8 @@
         "Daily calorie, protein, carb and fat targets from the Mifflin-St Jeor equation",
         "Projected goal-weight date",
         "One-tap re-logging of recent meals",
+        "Optional meal reminders, only when a meal is not logged yet",
+        "Usual portion offered for dishes you log often",
         "Weekly and monthly history, days on target and weight trend",
         "Apple Watch app, widgets and complications",
         "Optional iCloud sync and Apple Health",
@@ -110,7 +112,7 @@
       "url": "https://www.dustinejao.com/caloff/",
       "name": "CalOff: AI Calorie Counter That Works Offline",
       "inLanguage": "en",
-      "dateModified": "2026-12-25",
+      "dateModified": "2026-12-26",
       "isPartOf": { "@id": "https://www.dustinejao.com/#website" },
       "about": { "@id": "https://www.dustinejao.com/caloff/#app" },
       "mainEntity": { "@id": "https://www.dustinejao.com/caloff/#app" },
@@ -139,7 +141,8 @@
     {"@type": "Question", "name": "How accurate is CalOff's photo calorie count?", "acceptedAnswer": {"@type": "Answer", "text": "A photo gives an estimate, not a measurement: hidden oil, a deep bowl or an unusual recipe can throw it off. CalOff shows the estimate for review before anything is logged. You can rename the dish, adjust the portion, and add sauce, oil or rice as separate items, and CalOff remembers your corrections. For packaged food, scanning the nutrition label reads the printed numbers instead. How to get better photo estimates."}},
     {"@type": "Question", "name": "Does CalOff know Filipino food?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The built-in database includes nearly 200 Filipino dishes, from adobo, sinigang and kare-kare to silog plates, kakanin and street food, with everyday serving sizes. The on-device model was chosen partly because it names dishes like sinigang na bangus instead of calling them soup. See the calories in 139 Filipino dishes."}},
     {"@type": "Question", "name": "Can CalOff scan barcodes and nutrition labels?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, both offline. Label scanning reads the calories and macros printed on a nutrition facts panel. Barcode lookup checks a built-in catalogue of packaged foods from Open Food Facts; if a product is not in it, scan its label instead."}},
-    {"@type": "Question", "name": "Does CalOff work on Apple Watch?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The Apple Watch app shows calories left and today's macros, and CalOff has watch complications and iPhone home-screen and Lock Screen widgets."}},
+    {"@type": "Question", "name": "Does CalOff work on Apple Watch?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The Apple Watch app shows calories left and a bar for each macro. One tap logs a usual food or a 100, 250 or 500 kcal preset, and Undo stays for 5 seconds. CalOff also has watch complications, including protein left, and iPhone home-screen and Lock Screen widgets."}},
+    {"@type": "Question", "name": "Can CalOff remind me to log a meal?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, if you turn it on. Reminders are off by default. A reminder comes only when that meal is not logged yet, and you can change the time or switch off any meal. They are made on your iPhone, not sent from a server."}},
     {"@type": "Question", "name": "Is CalOff available on Android?", "acceptedAnswer": {"@type": "Answer", "text": "Not yet. CalOff is on the App Store for iPhone with iOS 16.4 or later."}},
     {"@type": "Question", "name": "How does CalOff calculate my daily calorie target?", "acceptedAnswer": {"@type": "Answer", "text": "CalOff uses the Mifflin-St Jeor equation for resting energy, multiplies it by an activity factor from 1.2 to 1.725, then subtracts 500 kcal a day to lose weight or adds 350 to gain. Targets never go below 1,200 kcal for women or 1,500 for men, and the goal date assumes about 7,700 kcal per kilogram, capped at 1 kg a week. The app cites each source. The same maths runs in the free calorie calculator."}},
     {"@type": "Question", "name": "How is CalOff different from Cal AI?", "acceptedAnswer": {"@type": "Answer", "text": "Both count calories from a photo. CalOff runs the recognition on the iPhone, works in airplane mode and needs no account. Cal AI's App Store privacy label lists identifiers and usage data that may be used to track you; CalOff's lists only purchases, not linked to you. Full comparison."}},
@@ -329,7 +332,8 @@
       <h2>See your week. <span class="light">Stay on target.</span></h2>
       <p class="sub">Daily totals against your target, 7, 14 and 30-day averages, days on target, and your weight trend. Log your usual breakfast again with one tap.</p>
       <ul class="checks">
-        <li><b>Apple Watch</b> shows calories left and today's macros on your wrist.</li>
+        <li><b>Apple Watch</b> shows calories left and each macro. One tap logs a usual food or 100, 250 or 500 kcal, with 5 seconds to undo.</li>
+        <li><b>Meal reminders</b> come only when a meal is not logged yet. Off until you turn them on.</li>
         <li><b>Widgets</b> on the Home Screen and Lock Screen, and watch complications.</li>
         <li><b>A streak</b> that counts days you logged anything, not days you were perfect.</li>
       </ul>
@@ -415,7 +419,8 @@
     <details><summary>How accurate is CalOff's photo calorie count?</summary><div><p>A photo gives an estimate, not a measurement: hidden oil, a deep bowl or an unusual recipe can throw it off. CalOff shows the estimate for review before anything is logged. You can rename the dish, adjust the portion, and add sauce, oil or rice as separate items, and CalOff remembers your corrections. For packaged food, scanning the nutrition label reads the printed numbers instead. <a href="/caloff/how-to-count-calories-from-a-photo/">How to get better photo estimates</a>.</p></div></details>
     <details><summary>Does CalOff know Filipino food?</summary><div><p>Yes. The built-in database includes nearly 200 Filipino dishes, from adobo, sinigang and kare-kare to silog plates, kakanin and street food, with everyday serving sizes. The on-device model was chosen partly because it names dishes like sinigang na bangus instead of calling them soup. <a href="/caloff/filipino-food-calories/">See the calories in 139 Filipino dishes</a>.</p></div></details>
     <details><summary>Can CalOff scan barcodes and nutrition labels?</summary><div><p>Yes, both offline. Label scanning reads the calories and macros printed on a nutrition facts panel. Barcode lookup checks a built-in catalogue of packaged foods from Open Food Facts; if a product is not in it, scan its label instead.</p></div></details>
-    <details><summary>Does CalOff work on Apple Watch?</summary><div><p>Yes. The Apple Watch app shows calories left and today's macros, and CalOff has watch complications and iPhone home-screen and Lock Screen widgets.</p></div></details>
+    <details><summary>Does CalOff work on Apple Watch?</summary><div><p>Yes. The Apple Watch app shows calories left and a bar for each macro. One tap logs a usual food or a 100, 250 or 500 kcal preset, and Undo stays for 5 seconds. CalOff also has watch complications, including protein left, and iPhone home-screen and Lock Screen widgets.</p></div></details>
+    <details><summary>Can CalOff remind me to log a meal?</summary><div><p>Yes, if you turn it on. Reminders are off by default. A reminder comes only when that meal is not logged yet, and you can change the time or switch off any meal. They are made on your iPhone, not sent from a server.</p></div></details>
     <details><summary>Is CalOff available on Android?</summary><div><p>Not yet. CalOff is on the App Store for iPhone with iOS 16.4 or later.</p></div></details>
     <details><summary>How does CalOff calculate my daily calorie target?</summary><div><p>CalOff uses the Mifflin-St Jeor equation for resting energy, multiplies it by an activity factor from 1.2 to 1.725, then subtracts 500 kcal a day to lose weight or adds 350 to gain. Targets never go below 1,200 kcal for women or 1,500 for men, and the goal date assumes about 7,700 kcal per kilogram, capped at 1 kg a week. The app cites each source. The same maths runs in the free <a href="/caloff/calorie-calculator/">calorie calculator</a>.</p></div></details>
     <details><summary>How is CalOff different from Cal AI?</summary><div><p>Both count calories from a photo. CalOff runs the recognition on the iPhone, works in airplane mode and needs no account. Cal AI's App Store privacy label lists identifiers and usage data that may be used to track you; CalOff's lists only purchases, not linked to you. <a href="/caloff/cal-ai-alternative/">Full comparison</a>.</p></div></details>

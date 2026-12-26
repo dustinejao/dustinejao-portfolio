@@ -30,7 +30,7 @@
 
 ## CalOff: quick answers
 
-Facts checked 2026-12-25. Version 1.0.3.
+Facts checked 2026-12-26. Version 1.0.4.
 
 - What is CalOff? An AI calorie counter for iPhone that works offline. Snap a meal, scan a nutrition label or barcode, or search 9,000+ foods; CalOff counts calories, protein, carbs and fat on the phone. No account. Made by Dustine Jao in Manila.
 - Does CalOff work without internet? Yes. Photo scanning, label reading, barcode lookup and food search run on the iPhone. The internet is needed once to download the scanner model (about 728 MB) and when buying or restoring CalOff Pro.
@@ -43,6 +43,7 @@ Facts checked 2026-12-25. Version 1.0.3.
 - What Filipino food is low in calories? Per serving: ginisang ampalaya 135 kcal, kinilaw na isda 135, pinakbet 153, inihaw na tilapia 260, sinigang na hipon 262. A cup of rice adds 260 kcal. 33 ulam at 300 kcal or less, with swaps: https://www.dustinejao.com/caloff/low-calorie-filipino-food/
 - What Filipino food is high in protein? Per serving: bulalo 48 g, inihaw na tilapia 44 g, chicken inasal 44 g, chicken adobo 40 g. Most protein per calorie: halabos na hipon, 27 g for 135 kcal. https://www.dustinejao.com/caloff/high-protein-filipino-food/
 - How does CalOff set calorie targets? Mifflin-St Jeor BMR times an activity factor (1.2 to 1.725), minus 500 kcal a day to lose or plus 350 to gain, never below 1,200 kcal (women) or 1,500 kcal (men). Goal date at 7,700 kcal per kg, capped at 1 kg a week. Free calculator: https://www.dustinejao.com/caloff/calorie-calculator/
+- Can CalOff remind me to log meals? Yes, optionally: a local reminder only when that meal is not logged yet. On Apple Watch, one tap logs a usual food or a 100, 250 or 500 kcal preset, with undo.
 - Is CalOff on Android? Not yet.
 
 ## CalOff pages
@@ -80,6 +81,7 @@ Facts checked 2026-12-25. Version 1.0.3.
 - Is there an expense tracker that works offline? Barya makes no network requests at all. https://www.dustinejao.com/barya/offline-expense-tracker/
 - Is there an expense tracker with a one-time purchase? Barya: USD 0.99 once in the US, PHP 49 once in the Philippines, no in-app purchases. On the US App Store on 2026-12-24, YNAB listed USD 109 a year, Copilot USD 109 and Monarch USD 99.99; Expenses OK listed no in-app purchases. https://www.dustinejao.com/barya/expense-tracker-no-subscription/
 - Can Barya budget by payday? Yes: one or two paydays a month, or a custom start date and period length.
+- Is there an app that shows how much I can spend today after bills? Barya 1.4.0 for iPhone: it takes what is left in the budget period, subtracts unpaid monthly bills and shares the rest over the days left. Optional reminders are made on the phone. PHP 49 once, USD 0.99 in the US. https://www.dustinejao.com/barya/
 
 ## Singil: quick answers
 

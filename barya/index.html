@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Barya | Offline Expense Tracker &amp; Receipt Scanner for iPhone</title>
-<meta name="description" content="Track expenses offline with Barya for iPhone. Log spending in two taps, scan receipts and import bank statements. No account or subscription. ₱49 once.">
+<title>Barya | Offline Budget &amp; Expense Tracker for iPhone</title>
+<meta name="description" content="Know what you can spend today. Barya is an offline budget and expense tracker for iPhone, with bills, receipts and paydays. No subscription. ₱49 once.">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#000000">
 <meta name="apple-itunes-app" content="app-id=6811890999">
@@ -14,8 +14,8 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Barya">
 <meta property="og:url" content="https://www.dustinejao.com/barya/">
-<meta property="og:title" content="Barya | Offline Expense Tracker &amp; Receipt Scanner for iPhone">
-<meta property="og:description" content="Track expenses, scan receipts and import bank statements on your iPhone. Offline, with no account or subscription. ₱49 once on the Philippine App Store.">
+<meta property="og:title" content="Barya | Offline Budget &amp; Expense Tracker for iPhone">
+<meta property="og:description" content="Know what you can spend today, with bills set aside first. An offline budget and expense tracker for iPhone. No account or subscription. ₱49 once.">
 <meta name="twitter:card" content="summary_large_image">
 <meta property="og:image" content="https://www.dustinejao.com/images/og/barya.png">
 <meta property="og:image:width" content="1200">
@@ -37,17 +37,19 @@
       "@type": "MobileApplication",
       "name": "Barya",
       "alternateName": "Barya: Offline Expense Tracker",
-      "description": "Track expenses offline with Barya for iPhone. Log spending in two taps, scan receipts and import bank statements. No account or subscription. ₱49 once.",
+      "description": "Know what you can spend today. Barya is an offline budget and expense tracker for iPhone, with bills, receipts and paydays. No subscription. ₱49 once.",
       "url": "https://www.dustinejao.com/barya/",
       "image": "https://www.dustinejao.com/images/og/barya.png",
       "operatingSystem": "iOS 16.4 or later",
       "applicationCategory": "FinanceApplication",
-      "softwareVersion": "1.3.1",
+      "softwareVersion": "1.4.0",
       "featureList": [
         "Two-tap expense logging on a keypad that does arithmetic",
         "Receipt scanning on the iPhone: total, shop and items",
         "Bank and card statement import from a PDF or photo",
         "Daily, monthly and payday budgets",
+        "Monthly bills set aside before the daily figure",
+        "Optional local reminders",
         "Home Screen widget",
         "CSV export and backup",
         "No account, no ads, no network requests"
@@ -72,8 +74,8 @@
       "@type": "WebPage",
       "@id": "https://www.dustinejao.com/barya/#webpage",
       "url": "https://www.dustinejao.com/barya/",
-      "name": "Barya | Offline Expense Tracker & Receipt Scanner for iPhone",
-      "description": "Track expenses offline with Barya for iPhone. Log spending in two taps, scan receipts and import bank statements. No account or subscription. ₱49 once.",
+      "name": "Barya | Offline Budget & Expense Tracker for iPhone",
+      "description": "Know what you can spend today. Barya is an offline budget and expense tracker for iPhone, with bills, receipts and paydays. No subscription. ₱49 once.",
       "inLanguage": "en",
       "isPartOf": {
         "@id": "https://www.dustinejao.com/#website"
@@ -119,6 +121,9 @@
     {"@type": "Question", "name": "How much is Barya? Is it a subscription?", "acceptedAnswer": {"@type": "Answer", "text": "Barya is ₱49 once on the Philippine App Store and $0.99 on the US App Store. There is no subscription, no account and nothing to unlock later. Other countries see their local App Store price."}},
     {"@type": "Question", "name": "Is my spending data private?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. There is no server, no sign-in and no analytics. The ledger is encrypted on your iPhone, and Face ID, Touch ID or your passcode can lock the app."}},
     {"@type": "Question", "name": "How do I budget by payday (kinsenas at katapusan)?", "acceptedAnswer": {"@type": "Answer", "text": "Set Barya to one or two paydays a month, or choose your own start date and period length. The budget then runs from payday to payday instead of by calendar month, and the Home Screen widget shows what is left."}},
+    {"@type": "Question", "name": "How does Barya work out what I can spend today?", "acceptedAnswer": {"@type": "Answer", "text": "Choose “Work it out for me”. Barya takes what is left in your budget period, subtracts the bills you have not paid yet and shares the rest over the days left. Spend less today and tomorrow has more room."}},
+    {"@type": "Question", "name": "Can Barya track monthly bills?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Add rent, power, load or a subscription with its due day. Barya holds that money back before it shows what is left today. Tap PAID and the bill goes in your ledger, with Undo. If you logged it already, mark it as logged so it is not counted twice."}},
+    {"@type": "Question", "name": "Does Barya send reminders?", "acceptedAnswer": {"@type": "Answer", "text": "Only if you turn them on. There is an evening check-in, a note when a new budget starts, and a reminder the day before a bill is due and on the day. They are made on your iPhone, not sent from a server. With App lock on, they show no amount and no bill name."}},
     {"@type": "Question", "name": "Can Barya scan receipts and import bank statements?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Point the camera at a receipt and Barya reads the total, skipping the cash handed over and the change. Import a bank or card statement as a PDF, check the list, and only the rows you tick are saved."}},
     {"@type": "Question", "name": "Which currencies and iPhones does Barya support?", "acceptedAnswer": {"@type": "Answer", "text": "More than 160 currencies, with the peso and the ASEAN set at the top. Barya runs on iPhone with iOS 16.4 or later."}}
    ]
@@ -151,7 +156,7 @@
 <main id="main">
 
   <section class="hero container">
-    <span class="label">iPhone &middot; Offline expense tracker</span>
+    <span class="label">iPhone &middot; Offline budget and expense tracker</span>
     <h1>Two taps<br>and it is logged.</h1>
     <p class="lede">
       Barya is an offline expense tracker for iPhone. Type the amount on the app's own keypad, tap what it
@@ -288,6 +293,18 @@
         <p>Start with five, rename the list to whatever you actually spend on, and put your favourites first. Make a new one from the entry screen and it logs to it in the same tap.</p>
       </div>
       <div class="row">
+        <span class="label strong">Safe to spend</span>
+        <p>Choose <b>Work it out for me</b> and Barya shares what is left over the days until your next payday or reset. Spend less today and tomorrow has more room.</p>
+      </div>
+      <div class="row">
+        <span class="label strong">Bills first</span>
+        <p>Add rent, power, load or a subscription with its due day. Unpaid bills are held back before you see what is left today. Tap PAID and it is in the ledger.</p>
+      </div>
+      <div class="row">
+        <span class="label strong">Reminders, if you want</span>
+        <p>An evening check-in, a note when a new budget starts, and a heads-up before a bill is due. They are made on the phone, and with App lock on they show no amount.</p>
+      </div>
+      <div class="row">
         <span class="label strong">Budgets that remember</span>
         <p>Change this month's budget and last month keeps its own. Budgets are a history, not a number, so the ledger never rewrites whether a past month was over or under.</p>
       </div>
@@ -326,6 +343,18 @@
       <details>
         <summary><span>How do I budget by payday (kinsenas at katapusan)?</span><span class="sign" aria-hidden="true"></span></summary>
         <div class="answer"><p>Set Barya to one or two paydays a month, or choose your own start date and period length. The budget then runs from payday to payday instead of by calendar month, and the Home Screen widget shows what is left.</p></div>
+      </details>
+      <details>
+        <summary><span>How does Barya work out what I can spend today?</span><span class="sign" aria-hidden="true"></span></summary>
+        <div class="answer"><p>Choose &ldquo;Work it out for me&rdquo;. Barya takes what is left in your budget period, subtracts the bills you have not paid yet and shares the rest over the days left. Spend less today and tomorrow has more room.</p></div>
+      </details>
+      <details>
+        <summary><span>Can Barya track monthly bills?</span><span class="sign" aria-hidden="true"></span></summary>
+        <div class="answer"><p>Yes. Add rent, power, load or a subscription with its due day. Barya holds that money back before it shows what is left today. Tap PAID and the bill goes in your ledger, with Undo. If you logged it already, mark it as logged so it is not counted twice.</p></div>
+      </details>
+      <details>
+        <summary><span>Does Barya send reminders?</span><span class="sign" aria-hidden="true"></span></summary>
+        <div class="answer"><p>Only if you turn them on. There is an evening check-in, a note when a new budget starts, and a reminder the day before a bill is due and on the day. They are made on your iPhone, not sent from a server. With App lock on, they show no amount and no bill name.</p></div>
       </details>
       <details>
         <summary><span>Can Barya scan receipts and import bank statements?</span><span class="sign" aria-hidden="true"></span></summary>
