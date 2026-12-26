@@ -210,6 +210,7 @@ h3 { margin: 0 0 6px; font-size: 19px; font-weight: 600; letter-spacing: -.3px; 
 .way .shot img { width: 78%; border-radius: 28px 28px 0 0; border: 6px solid #1C1C1E; border-bottom: 0; }
 
 .split { display: grid; gap: 36px; align-items: center; }
+.split > * { min-width: 0; }
 @media (min-width: 860px) { .split { grid-template-columns: 1fr 1fr; gap: 64px; } .split.flip > :first-child { order: 2; } }
 .split .art { display: flex; justify-content: center; }
 
